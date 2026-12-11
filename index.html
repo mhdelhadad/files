@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12312e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ملفاتي">
+<title>ملفاتي</title>
+<style>
+  :root{
+    --ink:#23201d; --ink-2:#5c554d; --ink-3:#8a8178;
+    --line:#e3ddd4; --paper:#fdfcf9; --card:#ffffff;
+    --teal:#4f8d80; --teal-soft:#eaf2f0; --green:#1f7a4d;
+    --sand:#f3efe7; --deep:#12312e; --deep-2:#0f766e;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;
+    font-size:16px; line-height:1.5; padding:0 0 48px;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+  header{
+    background:linear-gradient(160deg,var(--deep) 0%,#17544f 55%,var(--deep-2) 100%);
+    color:#fff; padding:28px 0 26px; position:relative; overflow:hidden;
+    border-radius:0 0 22px 22px;
+  }
+  header .moon{
+    position:absolute; left:-30px; top:-34px; width:140px; height:140px;
+    border-radius:50%; background:rgba(255,255,255,.07); pointer-events:none;
+  }
+  header .moon:after{
+    content:""; position:absolute; right:36px; top:36px; width:140px; height:140px;
+    border-radius:50%; background:#17544f;
+  }
+  header .wrap{position:relative}
+  .kicker{
+    font-size:13px; letter-spacing:.5px; margin:0 0 6px;
+    color:#a9d9d2; font-weight:700;
+  }
+  header h1{font-size:27px; line-height:1.25; margin:0 0 8px; font-weight:700; letter-spacing:-.2px}
+  header .lead{margin:0; font-size:14.5px; color:#d8ece8}
+
+  main{padding-top:18px}
+
+  .toolbar{display:flex; flex-direction:column; gap:12px; margin-bottom:6px}
+  .search{
+    width:100%; min-height:46px; padding:11px 14px; font:inherit; font-size:16px;
+    border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--ink);
+  }
+  .search:focus{outline:2px solid var(--teal); outline-offset:1px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; padding:2px 0 4px}
+  .chip{
+    flex:0 0 auto; font:inherit; font-size:14px; font-weight:600;
+    border:1px solid var(--line); background:#fff; color:var(--ink-2);
+    padding:9px 16px; border-radius:999px; min-height:40px; cursor:pointer;
+  }
+  .chip[aria-pressed="true"]{background:var(--teal-soft); border-color:#cfe6e3; color:#17544f}
+
+  h2{
+    font-size:17px; margin:26px 0 10px; font-weight:700;
+    display:flex; align-items:center; gap:8px;
+  }
+  h2 .n{font-size:13px; font-weight:600; color:var(--ink-3)}
+
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:12px; margin-bottom:10px;
+    display:flex; align-items:flex-start; gap:12px;
+  }
+  .badge{
+    flex:0 0 auto; width:44px; height:44px; border-radius:12px;
+    display:flex; align-items:center; justify-content:center;
+    background:var(--sand); color:#6b4a15;
+  }
+  .badge svg{width:22px; height:22px; display:block}
+  .badge.img{background:var(--teal-soft); color:#17544f}
+  .badge.audio{background:#eef4f2; color:#2b5651}
+  .badge.video{background:#f6efe6; color:#8a5a1f}
+  .thumb{width:44px; height:44px; border-radius:12px; object-fit:cover; display:block; background:var(--sand)}
+
+  .body{flex:1 1 auto; min-width:0}
+  .name{font-size:16px; font-weight:700; margin:0 0 3px; line-height:1.35; word-break:break-word}
+  .name a{color:inherit; text-decoration:none}
+  .meta{margin:0; font-size:13px; color:var(--ink-3)}
+  .note{margin:4px 0 0; font-size:13px; color:var(--ink-2)}
+
+  .dl{
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:6px;
+    background:var(--green); color:#fff; text-decoration:none;
+    font-size:14px; font-weight:700; padding:10px 15px; border-radius:999px;
+    min-height:42px;
+  }
+  .dl svg{width:16px; height:16px; display:block}
+  .dl:active{transform:translateY(1px)}
+
+  .media{width:100%; margin-top:10px; border-radius:10px; display:block}
+  audio.media{height:40px}
+  video.media{max-height:190px; background:#000}
+
+  .empty{color:var(--ink-3); font-size:14px; text-align:center; padding:26px 0}
+  footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line);
+         font-size:12.5px; color:var(--ink-3); text-align:center; line-height:1.7}
+
+  @media (max-width:400px){
+    header h1{font-size:24px}
+    .card{gap:10px; padding:11px}
+    .dl{padding:9px 12px; font-size:13px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="moon"></div>
+  <div class="wrap">
+    <p class="kicker">ملفاتي</p>
+    <h1>كل الملفات في مكان واحد</h1>
+    <p class="lead" id="lead">الأحدث الأول</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <input class="search" id="q" type="search" placeholder="دوّر على ملف بالاسم…" aria-label="بحث في الملفات">
+    <div class="chips" id="chips" role="group" aria-label="تصفية بالنوع"></div>
+  </div>
+
+  <div id="sections"></div>
+  <p class="empty" id="empty" hidden>مفيش ملفات مطابقة.</p>
+</main>
+
+<footer class="wrap">
+  <div id="updated"></div>
+  <div>الصفحة دي بتتحدث لوحدها من ملف files.json في الريبو.</div>
+</footer>
+
+<script>
+(function(){
+  var TYPES = {
+    excel:{label:"Excel", badge:"excel"},
+    image:{label:"صور", badge:"img"},
+    video:{label:"فيديو", badge:"video"},
+    audio:{label:"صوت", badge:"audio"}
+  };
+  var MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+
+  var ICONS = {
+    excel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 12l4 5M13 12l-4 5"/></svg>',
+    img:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5-6 6-3-3-4 4"/></svg>',
+    audio:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>',
+    video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5l5-3v9l-5-3z"/></svg>'
+  };
+  var DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></svg>';
+
+  function fmtSize(b){
+    if(!b && b !== 0) return "";
+    if(b < 1024) return b + " بايت";
+    var kb = b/1024;
+    if(kb < 1024) return (kb < 10 ? kb.toFixed(1) : Math.round(kb)) + " ك.ب";
+    var mb = kb/1024;
+    return (mb < 10 ? mb.toFixed(1) : Math.round(mb)) + " م.ب";
+  }
+  function fmtDate(d){
+    var p = String(d||"").split("-");
+    if(p.length !== 3) return d || "";
+    var m = parseInt(p[1],10), day = parseInt(p[2],10);
+    return day + " " + (MONTHS[m-1] || "") + " " + p[0];
+  }
+  function sortKey(it){ return (it.date||"") + "T" + (it.time||"00:00"); }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]; }); }
+
+  var ALL = [], filter = "all", query = "";
+  var hashType = (location.hash || "").replace("#","");
+  if(hashType && TYPES[hashType]) filter = hashType;
+
+  function card(it){
+    var t = TYPES[it.type] || TYPES.excel;
+    var badge = t.badge === "img" && it.type === "image"
+      ? '<img class="thumb" src="'+esc(it.file)+'" alt="" loading="lazy">'
+      : '<div class="badge '+t.badge+'">'+(ICONS[it.type]||ICONS.excel)+'</div>';
+
+    var media = "";
+    if(it.type === "audio"){
+      media = '<audio class="media" controls preload="none" src="'+esc(it.file)+'"></audio>';
+    } else if(it.type === "video"){
+      media = '<video class="media" controls preload="none" playsinline'
+        + (it.poster ? ' poster="'+esc(it.poster)+'"' : '')
+        + ' src="'+esc(it.file)+'"></video>';
+    }
+
+    return '<article class="card">'
+      + badge
+      + '<div class="body">'
+      +   '<p class="name"><a href="'+esc(it.file)+'" target="_blank" rel="noopener">'+esc(it.name)+'</a></p>'
+      +   '<p class="meta">'+esc(fmtDate(it.date))+' · '+esc(fmtSize(it.size))+'</p>'
+      +   (it.note ? '<p class="note">'+esc(it.note)+'</p>' : '')
+      +   media
+      + '</div>'
+      + '<a class="dl" href="'+esc(it.file)+'" download>'+DL_ICON+'<span>تحميل</span></a>'
+      + '</article>';
+  }
+
+  function render(){
+    var secs = document.getElementById("sections");
+    var items = ALL.filter(function(it){
+      if(filter !== "all" && it.type !== filter) return false;
+      if(query && String(it.name).toLowerCase().indexOf(query) === -1) return false;
+      return true;
+    });
+    items.sort(function(a,b){ return sortKey(b).localeCompare(sortKey(a)); });
+
+    var groups = {}, order = [];
+    items.forEach(function(it){
+      if(!groups[it.type]){ groups[it.type] = []; order.push(it.type); }
+      groups[it.type].push(it);
+    });
+    // sections ordered by their newest item
+    order.sort(function(a,b){ return sortKey(groups[b][0]).localeCompare(sortKey(groups[a][0])); });
+
+    var html = "";
+    order.forEach(function(type){
+      var t = TYPES[type] || {label:type};
+      html += '<h2>'+esc(t.label)+' <span class="n">('+groups[type].length+')</span></h2>';
+      html += groups[type].map(card).join("");
+    });
+    secs.innerHTML = html;
+    document.getElementById("empty").hidden = items.length > 0;
+  }
+
+  function buildChips(){
+    var counts = {};
+    ALL.forEach(function(it){ counts[it.type] = (counts[it.type]||0)+1; });
+    var defs = [["all","الكل"]].concat(Object.keys(TYPES).filter(function(k){ return counts[k]; })
+      .map(function(k){ return [k, TYPES[k].label]; }));
+    var box = document.getElementById("chips");
+    box.innerHTML = defs.map(function(d){
+      var n = d[0] === "all" ? ALL.length : counts[d[0]];
+      return '<button class="chip" type="button" data-type="'+d[0]+'" aria-pressed="'+(d[0]===filter)+'">'
+        + esc(d[1]) + ' ' + n + '</button>';
+    }).join("");
+    box.addEventListener("click", function(e){
+      var b = e.target.closest(".chip"); if(!b) return;
+      filter = b.getAttribute("data-type");
+      if(history.replaceState) history.replaceState(null,"", filter === "all" ? location.pathname : "#"+filter);
+      [].forEach.call(box.children, function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+      render();
+    });
+  }
+
+  document.getElementById("q").addEventListener("input", function(e){
+    query = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  fetch("files.json", {cache:"no-store"})
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      ALL = (data.items || []).slice();
+      document.getElementById("lead").textContent = ALL.length + " ملف · الأحدث الأول";
+      if(data.updated){
+        var p = String(data.updated).split("-");
+        document.getElementById("updated").textContent = "آخر تحديث: " + fmtDate(data.updated);
+      }
+      buildChips();
+      render();
+    })
+    .catch(function(){
+      document.getElementById("sections").innerHTML =
+        '<p class="empty">تعذر تحميل قائمة الملفات. جرّب تحديث الصفحة.</p>';
+    });
+})();
+</script>
+</body>
+</html>
