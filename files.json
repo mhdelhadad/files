@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "name": "حلقة الجدي — النسخة النهائية",
+      "file": "files/goat_episode6_final.mp4",
+      "type": "video",
+      "date": "2026-12-22",
+      "time": "20:10",
+      "size": 20585821,
+      "note": "١:٢٢ دقيقة · 720p · تعليق صوتي ليدا",
+      "poster": "files/goat_episode6_poster.jpg"
+    },
     {
       "name": "صورة قناة أصدقاء الغابة — الغلاف 2560×1440",
       "file": "files/channel_banner_2560.jpg",
