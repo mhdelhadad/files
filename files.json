@@ -1,201 +1,210 @@
 {
-  "updated": "2026-12-24",
-  "items": [
-    {
-      "name": "حلقة الجدي — النسخة النهائية",
-      "file": "files/goat_episode6_final.mp4",
-      "type": "video",
-      "date": "2026-12-22",
-      "time": "20:10",
-      "size": 20585821,
-      "note": "١:٢٢ دقيقة · 720p · تعليق صوتي ليدا",
-      "poster": "files/goat_episode6_poster.jpg"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الغلاف 2560×1440",
-      "file": "files/channel_banner_2560.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "21:24",
-      "size": 122718,
-      "note": "غلاف القناة · 2560×1440"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — النحلة في المنتصف",
-      "file": "files/channel_profile_800_bee.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:26",
-      "size": 239398,
-      "note": "صورة الملف الشخصي · النحلة كبيرة في المقدمة · 800×800"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الغلاف",
-      "file": "files/channel_banner_2048.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:24",
-      "size": 860537,
-      "note": "غلاف القناة · 2048×1152"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الملف الشخصي",
-      "file": "files/channel_profile_800.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:24",
-      "size": 384253,
-      "note": "صورة الملف الشخصي · 800×800"
-    },
-    {
-      "name": "تصفية عهدة هشام — مرتبة بالتاريخ",
-      "file": "files/tasfiya-ahd-hisham-murattab-bil-tarikh.xlsx",
-      "type": "excel",
-      "date": "2026-12-24",
-      "time": "05:58",
-      "size": 28195,
-      "note": "محدّثة 24/12/2026 · بمعادلات: الرصيد الجاري والإجماليات والبنود بتتحسب لوحدها · آخر رصيد 9,907"
-    },
-    {
-      "name": "أصل هشام — الاستلامات بالأحمر",
-      "file": "files/asl-hisham-istilamat-bil-ahmar.xlsx",
-      "type": "excel",
-      "date": "2026-12-24",
-      "time": "05:58",
-      "size": 46626,
-      "note": "محدّث 23/12/2026 · حركات الأسبوع مضافة · الاستلامات بالأحمر"
-    },
-    {
-      "name": "ملاحظات مستخلصات فندق ريتال ساوث",
-      "file": "files/molahazat-mostakhlasat-rital-south.xlsx",
-      "type": "excel",
-      "date": "2026-12-11",
-      "time": "18:17",
-      "size": 8666,
-      "note": "ملاحظات على بنود المستخلص"
-    },
-    {
-      "name": "فرفور — الثعلب",
-      "file": "files/shakhsiyat-farfour.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 104474,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الأرنبة — بالبلوفر الأزرق",
-      "file": "files/shakhsiyat-arnouba.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 92577,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الفرخة والديك",
-      "file": "files/shakhsiyat-farkha-w-dik.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 165091,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الجدي",
-      "file": "files/shakhsiyat-gady.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 88722,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "النحلة",
-      "file": "files/shakhsiyat-nahla.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 77993,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "التعليق الصوتي — النسخة الأولى",
-      "file": "files/ta3liq-sawti-1.ogg",
-      "type": "audio",
-      "date": "2026-12-11",
-      "time": "15:23",
-      "size": 470315,
-      "note": "دقيقة و17 ثانية · صوت مولّد"
-    },
-    {
-      "name": "التعليق الصوتي — النسخة الثانية",
-      "file": "files/ta3liq-sawti-2.ogg",
-      "type": "audio",
-      "date": "2026-12-11",
-      "time": "15:26",
-      "size": 487143,
-      "note": "دقيقة و20 ثانية · أهدى وأبطأ"
-    },
-    {
-      "name": "مشهد 3",
-      "file": "files/scene3.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2006292,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene3-poster.jpg"
-    },
-    {
-      "name": "مشهد 4",
-      "file": "files/scene4.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2043037,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene4-poster.jpg"
-    },
-    {
-      "name": "مشهد 5",
-      "file": "files/scene5.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2014343,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene5-poster.jpg"
-    },
-    {
-      "name": "مشهد 6",
-      "file": "files/scene6.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 1990946,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene6-poster.jpg"
-    },
-    {
-      "name": "مشهد 7",
-      "file": "files/scene7.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 1640322,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene7-poster.jpg"
-    },
-    {
-      "name": "مشهد 8",
-      "file": "files/scene8.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2497858,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene8-poster.jpg"
-    }
-  ]
+ "updated": "2026-12-25",
+ "items": [
+  {
+   "name": "ابلكيشن العهدة — نسخة أندرويد (APK)",
+   "file": "files/ahd-1.0.apk",
+   "type": "apk",
+   "date": "2026-12-25",
+   "time": "16:20",
+   "size": 16964,
+   "note": "ثبّته على الموبايل · نفس الابلكيشن والسحابة · بيشتغل أوفلاين · مش على بلاي ستور"
+  },
+  {
+   "name": "حلقة الجدي — النسخة النهائية",
+   "file": "files/goat_episode6_final.mp4",
+   "type": "video",
+   "date": "2026-12-22",
+   "time": "20:10",
+   "size": 20585821,
+   "note": "١:٢٢ دقيقة · 720p · تعليق صوتي ليدا",
+   "poster": "files/goat_episode6_poster.jpg"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الغلاف 2560×1440",
+   "file": "files/channel_banner_2560.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "21:24",
+   "size": 122718,
+   "note": "غلاف القناة · 2560×1440"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — النحلة في المنتصف",
+   "file": "files/channel_profile_800_bee.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:26",
+   "size": 239398,
+   "note": "صورة الملف الشخصي · النحلة كبيرة في المقدمة · 800×800"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الغلاف",
+   "file": "files/channel_banner_2048.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:24",
+   "size": 860537,
+   "note": "غلاف القناة · 2048×1152"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الملف الشخصي",
+   "file": "files/channel_profile_800.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:24",
+   "size": 384253,
+   "note": "صورة الملف الشخصي · 800×800"
+  },
+  {
+   "name": "تصفية عهدة هشام — مرتبة بالتاريخ",
+   "file": "files/tasfiya-ahd-hisham-murattab-bil-tarikh.xlsx",
+   "type": "excel",
+   "date": "2026-12-24",
+   "time": "05:58",
+   "size": 28195,
+   "note": "محدّثة 24/12/2026 · بمعادلات: الرصيد الجاري والإجماليات والبنود بتتحسب لوحدها · آخر رصيد 9,907"
+  },
+  {
+   "name": "أصل هشام — الاستلامات بالأحمر",
+   "file": "files/asl-hisham-istilamat-bil-ahmar.xlsx",
+   "type": "excel",
+   "date": "2026-12-24",
+   "time": "05:58",
+   "size": 46626,
+   "note": "محدّث 23/12/2026 · حركات الأسبوع مضافة · الاستلامات بالأحمر"
+  },
+  {
+   "name": "ملاحظات مستخلصات فندق ريتال ساوث",
+   "file": "files/molahazat-mostakhlasat-rital-south.xlsx",
+   "type": "excel",
+   "date": "2026-12-11",
+   "time": "18:17",
+   "size": 8666,
+   "note": "ملاحظات على بنود المستخلص"
+  },
+  {
+   "name": "فرفور — الثعلب",
+   "file": "files/shakhsiyat-farfour.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 104474,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الأرنبة — بالبلوفر الأزرق",
+   "file": "files/shakhsiyat-arnouba.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 92577,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الفرخة والديك",
+   "file": "files/shakhsiyat-farkha-w-dik.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 165091,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الجدي",
+   "file": "files/shakhsiyat-gady.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 88722,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "النحلة",
+   "file": "files/shakhsiyat-nahla.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 77993,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "التعليق الصوتي — النسخة الأولى",
+   "file": "files/ta3liq-sawti-1.ogg",
+   "type": "audio",
+   "date": "2026-12-11",
+   "time": "15:23",
+   "size": 470315,
+   "note": "دقيقة و17 ثانية · صوت مولّد"
+  },
+  {
+   "name": "التعليق الصوتي — النسخة الثانية",
+   "file": "files/ta3liq-sawti-2.ogg",
+   "type": "audio",
+   "date": "2026-12-11",
+   "time": "15:26",
+   "size": 487143,
+   "note": "دقيقة و20 ثانية · أهدى وأبطأ"
+  },
+  {
+   "name": "مشهد 3",
+   "file": "files/scene3.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2006292,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene3-poster.jpg"
+  },
+  {
+   "name": "مشهد 4",
+   "file": "files/scene4.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2043037,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene4-poster.jpg"
+  },
+  {
+   "name": "مشهد 5",
+   "file": "files/scene5.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2014343,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene5-poster.jpg"
+  },
+  {
+   "name": "مشهد 6",
+   "file": "files/scene6.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 1990946,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene6-poster.jpg"
+  },
+  {
+   "name": "مشهد 7",
+   "file": "files/scene7.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 1640322,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene7-poster.jpg"
+  },
+  {
+   "name": "مشهد 8",
+   "file": "files/scene8.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2497858,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene8-poster.jpg"
+  }
+ ]
 }
