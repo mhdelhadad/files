@@ -1,237 +1,237 @@
 {
-  "updated": "2027-01-01",
-  "items": [
-    {
-      "name": "تطبيق التحكم في راوتر Orange Flybox HH40V — إصدار 1.31",
-      "file": "files/routerctl-1.31.apk",
-      "type": "apk",
-      "date": "2027-01-01",
-      "time": "09:36",
-      "size": 205982,
-      "note": "نسخة 1.31 للاختبار · APK للأندرويد"
-    },
-    {
-      "name": "تطبيق التحكم في راوتر WE Huawei HG630 V2 — إصدار 0.90",
-      "file": "files/router-hg630-0.90.apk",
-      "type": "apk",
-      "date": "2027-01-01",
-      "time": "09:36",
-      "size": 99051,
-      "note": "نسخة 0.90 للاختبار · APK للأندرويد"
-    },
-    {
-      "name": "ابلكيشن العهدة — نسخة أندرويد (APK)",
-      "file": "files/ahd-1.1.apk",
-      "type": "apk",
-      "date": "2026-12-29",
-      "time": "08:30",
-      "size": 16964,
-      "note": "ثبّته على الموبايل · نسخة 1.1 — امسح النسخة القديمة الأول · بيشتغل أوفلاين · تصدير Excel بقى بيحفظ الملف في التنزيلات"
-    },
-    {
-      "name": "راوتر",
-      "file": "files/routerctl-1.25.apk",
-      "type": "apk",
-      "date": "2026-12-25",
-      "time": "23:04",
-      "size": 177310,
-      "note": "تطبيق التحكم في الراوتر · الإصدار 1.25 · ثبّته على الموبايل · مش على بلاي ستور"
-    },
-    {
-      "name": "حلقة الجدي — النسخة النهائية",
-      "file": "files/goat_episode6_final.mp4",
-      "type": "video",
-      "date": "2026-12-22",
-      "time": "20:10",
-      "size": 20585821,
-      "note": "١:٢٢ دقيقة · 720p · تعليق صوتي ليدا",
-      "poster": "files/goat_episode6_poster.jpg"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الغلاف 2560×1440",
-      "file": "files/channel_banner_2560.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "21:24",
-      "size": 122718,
-      "note": "غلاف القناة · 2560×1440"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — النحلة في المنتصف",
-      "file": "files/channel_profile_800_bee.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:26",
-      "size": 239398,
-      "note": "صورة الملف الشخصي · النحلة كبيرة في المقدمة · 800×800"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الغلاف",
-      "file": "files/channel_banner_2048.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:24",
-      "size": 860537,
-      "note": "غلاف القناة · 2048×1152"
-    },
-    {
-      "name": "صورة قناة أصدقاء الغابة — الملف الشخصي",
-      "file": "files/channel_profile_800.jpg",
-      "type": "image",
-      "date": "2026-12-21",
-      "time": "20:24",
-      "size": 384253,
-      "note": "صورة الملف الشخصي · 800×800"
-    },
-    {
-      "name": "تصفية عهدة هشام — مرتبة بالتاريخ",
-      "file": "files/tasfiya-ahd-hisham-murattab-bil-tarikh.xlsx",
-      "type": "excel",
-      "date": "2026-12-30",
-      "time": "13:20",
-      "size": 29147,
-      "note": "محدّثة 30/12/2026 · بمعادلات: الرصيد الجاري والإجماليات والبنود بتتحسب لوحدها · آخر رصيد 7,427"
-    },
-    {
-      "name": "أصل هشام — الاستلامات بالأحمر",
-      "file": "files/asl-hisham-istilamat-bil-ahmar.xlsx",
-      "type": "excel",
-      "date": "2026-12-30",
-      "time": "13:20",
-      "size": 46777,
-      "note": "محدّث 30/12/2026 · حركات الأسبوع مضافة · الاستلامات بالأحمر"
-    },
-    {
-      "name": "ملاحظات مستخلصات فندق ريتال ساوث",
-      "file": "files/molahazat-mostakhlasat-rital-south.xlsx",
-      "type": "excel",
-      "date": "2026-12-11",
-      "time": "18:17",
-      "size": 8666,
-      "note": "ملاحظات على بنود المستخلص"
-    },
-    {
-      "name": "فرفور — الثعلب",
-      "file": "files/shakhsiyat-farfour.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 104474,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الأرنبة — بالبلوفر الأزرق",
-      "file": "files/shakhsiyat-arnouba.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 92577,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الفرخة والديك",
-      "file": "files/shakhsiyat-farkha-w-dik.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 165091,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "الجدي",
-      "file": "files/shakhsiyat-gady.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 88722,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "النحلة",
-      "file": "files/shakhsiyat-nahla.png",
-      "type": "image",
-      "date": "2026-12-11",
-      "time": "18:27",
-      "size": 77993,
-      "note": "شخصية القصة · 512×512"
-    },
-    {
-      "name": "التعليق الصوتي — النسخة الأولى",
-      "file": "files/ta3liq-sawti-1.ogg",
-      "type": "audio",
-      "date": "2026-12-11",
-      "time": "15:23",
-      "size": 470315,
-      "note": "دقيقة و17 ثانية · صوت مولّد"
-    },
-    {
-      "name": "التعليق الصوتي — النسخة الثانية",
-      "file": "files/ta3liq-sawti-2.ogg",
-      "type": "audio",
-      "date": "2026-12-11",
-      "time": "15:26",
-      "size": 487143,
-      "note": "دقيقة و20 ثانية · أهدى وأبطأ"
-    },
-    {
-      "name": "مشهد 3",
-      "file": "files/scene3.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2006292,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene3-poster.jpg"
-    },
-    {
-      "name": "مشهد 4",
-      "file": "files/scene4.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2043037,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene4-poster.jpg"
-    },
-    {
-      "name": "مشهد 5",
-      "file": "files/scene5.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2014343,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene5-poster.jpg"
-    },
-    {
-      "name": "مشهد 6",
-      "file": "files/scene6.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 1990946,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene6-poster.jpg"
-    },
-    {
-      "name": "مشهد 7",
-      "file": "files/scene7.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 1640322,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene7-poster.jpg"
-    },
-    {
-      "name": "مشهد 8",
-      "file": "files/scene8.mp4",
-      "type": "video",
-      "date": "2026-12-11",
-      "time": "13:08",
-      "size": 2497858,
-      "note": "360p · 8 ثواني",
-      "poster": "files/scene8-poster.jpg"
-    }
-  ]
+ "updated": "2027-01-01",
+ "items": [
+  {
+   "name": "تطبيق التحكم في راوتر Orange Flybox HH40V — إصدار 1.31",
+   "file": "files/routerctl-1.31.apk",
+   "type": "apk",
+   "date": "2027-01-01",
+   "time": "09:36",
+   "size": 205982,
+   "note": "نسخة 1.31 للاختبار · APK للأندرويد"
+  },
+  {
+   "name": "تطبيق التحكم في راوتر WE Huawei HG630 V2 — إصدار 0.90",
+   "file": "files/router-hg630-0.90.apk",
+   "type": "apk",
+   "date": "2027-01-01",
+   "time": "09:36",
+   "size": 99051,
+   "note": "نسخة 0.90 للاختبار · APK للأندرويد"
+  },
+  {
+   "name": "ابلكيشن العهدة — نسخة أندرويد (APK)",
+   "file": "files/ahd-1.1.apk",
+   "type": "apk",
+   "date": "2026-12-29",
+   "time": "08:30",
+   "size": 16964,
+   "note": "ثبّته على الموبايل · نسخة 1.1 — امسح النسخة القديمة الأول · بيشتغل أوفلاين · تصدير Excel بقى بيحفظ الملف في التنزيلات"
+  },
+  {
+   "name": "راوتر",
+   "file": "files/routerctl-1.25.apk",
+   "type": "apk",
+   "date": "2026-12-25",
+   "time": "23:04",
+   "size": 177310,
+   "note": "تطبيق التحكم في الراوتر · الإصدار 1.25 · ثبّته على الموبايل · مش على بلاي ستور"
+  },
+  {
+   "name": "حلقة الجدي — النسخة النهائية",
+   "file": "files/goat_episode6_final.mp4",
+   "type": "video",
+   "date": "2026-12-22",
+   "time": "20:10",
+   "size": 20585821,
+   "note": "١:٢٢ دقيقة · 720p · تعليق صوتي ليدا",
+   "poster": "files/goat_episode6_poster.jpg"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الغلاف 2560×1440",
+   "file": "files/channel_banner_2560.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "21:24",
+   "size": 122718,
+   "note": "غلاف القناة · 2560×1440"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — النحلة في المنتصف",
+   "file": "files/channel_profile_800_bee.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:26",
+   "size": 239398,
+   "note": "صورة الملف الشخصي · النحلة كبيرة في المقدمة · 800×800"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الغلاف",
+   "file": "files/channel_banner_2048.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:24",
+   "size": 860537,
+   "note": "غلاف القناة · 2048×1152"
+  },
+  {
+   "name": "صورة قناة أصدقاء الغابة — الملف الشخصي",
+   "file": "files/channel_profile_800.jpg",
+   "type": "image",
+   "date": "2026-12-21",
+   "time": "20:24",
+   "size": 384253,
+   "note": "صورة الملف الشخصي · 800×800"
+  },
+  {
+   "name": "تصفية عهدة هشام — مرتبة بالتاريخ",
+   "file": "files/tasfiya-ahd-hisham-murattab-bil-tarikh.xlsx",
+   "type": "excel",
+   "date": "2026-12-30",
+   "time": "13:20",
+   "size": 29147,
+   "note": "محدّثة 30/12/2026 · بمعادلات: الرصيد الجاري والإجماليات والبنود بتتحسب لوحدها · آخر رصيد 7,427"
+  },
+  {
+   "name": "أصل هشام — الاستلامات بالأحمر",
+   "file": "files/asl-hisham-istilamat-bil-ahmar.xlsx",
+   "type": "excel",
+   "date": "2026-12-30",
+   "time": "13:20",
+   "size": 46777,
+   "note": "محدّث 30/12/2026 · حركات الأسبوع مضافة · الاستلامات بالأحمر"
+  },
+  {
+   "name": "ملاحظات مستخلصات فندق ريتال ساوث",
+   "file": "files/molahazat-mostakhlasat-rital-south.xlsx",
+   "type": "excel",
+   "date": "2026-12-11",
+   "time": "18:17",
+   "size": 8666,
+   "note": "ملاحظات على بنود المستخلص"
+  },
+  {
+   "name": "فرفور — الثعلب",
+   "file": "files/shakhsiyat-farfour.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 104474,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الأرنبة — بالبلوفر الأزرق",
+   "file": "files/shakhsiyat-arnouba.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 92577,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الفرخة والديك",
+   "file": "files/shakhsiyat-farkha-w-dik.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 165091,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "الجدي",
+   "file": "files/shakhsiyat-gady.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 88722,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "النحلة",
+   "file": "files/shakhsiyat-nahla.png",
+   "type": "image",
+   "date": "2026-12-11",
+   "time": "18:27",
+   "size": 77993,
+   "note": "شخصية القصة · 512×512"
+  },
+  {
+   "name": "التعليق الصوتي — النسخة الأولى",
+   "file": "files/ta3liq-sawti-1.ogg",
+   "type": "audio",
+   "date": "2026-12-11",
+   "time": "15:23",
+   "size": 470315,
+   "note": "دقيقة و17 ثانية · صوت مولّد"
+  },
+  {
+   "name": "التعليق الصوتي — النسخة الثانية",
+   "file": "files/ta3liq-sawti-2.ogg",
+   "type": "audio",
+   "date": "2026-12-11",
+   "time": "15:26",
+   "size": 487143,
+   "note": "دقيقة و20 ثانية · أهدى وأبطأ"
+  },
+  {
+   "name": "مشهد 3",
+   "file": "files/scene3.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2006292,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene3-poster.jpg"
+  },
+  {
+   "name": "مشهد 4",
+   "file": "files/scene4.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2043037,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene4-poster.jpg"
+  },
+  {
+   "name": "مشهد 5",
+   "file": "files/scene5.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2014343,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene5-poster.jpg"
+  },
+  {
+   "name": "مشهد 6",
+   "file": "files/scene6.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 1990946,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene6-poster.jpg"
+  },
+  {
+   "name": "مشهد 7",
+   "file": "files/scene7.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 1640322,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene7-poster.jpg"
+  },
+  {
+   "name": "مشهد 8",
+   "file": "files/scene8.mp4",
+   "type": "video",
+   "date": "2026-12-11",
+   "time": "13:08",
+   "size": 2497858,
+   "note": "360p · 8 ثواني",
+   "poster": "files/scene8-poster.jpg"
+  }
+ ]
 }
